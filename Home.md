@@ -2,6 +2,9 @@ Welcome to the neural_clbf wiki!
 
 This Wiki will hopefully include some descriptions of the concepts and fields that will be useful for running the Neural CLBF toolbox for your own projects.
 
+# Table of Contents
+- [aCLFController](https://github.com/kwesiRutledge/neural_clbf/wiki/aCLF-Controller-Class)
+
 # Datamodule Parameters
 
 The EpisodicDatamodule is the object which generates training and testing datasets for Neural CLBF Design. The EpisodicDataModule's docstring includes some useful descriptions of the optional parameters that you can provide to it, but I will add a few additional notes to this description afterward:
